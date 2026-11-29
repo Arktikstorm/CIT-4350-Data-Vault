@@ -9,7 +9,7 @@ A relational database supporting a water drone that monitors water quality and m
 | Member               | Focus area                     |
 | -------------------- | ------------------------------ |
 | Justin Reichelt      | normalization & relationships  |
-| ~~Prerit Acharya~~       | optional relationships & joins |
+| Justin Reichelt      | optional relationships & joins |
 | Hendrik Vanwingerden | data types & constraints       |
 | Josiah Maddicks      | requirements & schema design   |
 
